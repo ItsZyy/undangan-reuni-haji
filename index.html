@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Undangan Digital Reuni Haji 2024 - Menjalin Kembali Silaturahmi Jamaah Haji">
+  <title>Reuni Haji 2024</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 (Free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ==================== LOADING SCREEN ==================== -->
+  <div id="loading-screen" class="loading-screen">
+    <div class="loading-content">
+      <div class="loading-logo">
+        <i class="fas fa-kaaba"></i>
+      </div>
+      <h2 class="loading-title">Reuni Haji 2024</h2>
+      <div class="loading-spinner">
+        <div class="spinner-ring"></div>
+      </div>
+      <p class="loading-text">Memuat undangan...</p>
+    </div>
+  </div>
+
+  <!-- ==================== MUSIC PLAYER ==================== -->
+  <div class="music-player" id="musicPlayer">
+    <button class="music-toggle" id="musicToggle" aria-label="Putar/Hentikan Musik">
+      <span class="music-toggle-icon">
+        <i class="fas fa-play icon-play"></i>
+        <i class="fas fa-pause icon-pause"></i>
+      </span>
+    </button>
+    <audio id="bgMusic" loop preload="auto">
+      <source src="assets/audio/background-music.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar" id="navbar">
+    <div class="container navbar-container">
+      <a href="#hero" class="navbar-brand">
+        <i class="fas fa-kaaba"></i>
+        <span>Reuni Haji</span>
+      </a>
+      <button class="navbar-toggle" id="navbarToggle" aria-label="Buka menu navigasi">
+        <span class="toggle-bar"></span>
+        <span class="toggle-bar"></span>
+        <span class="toggle-bar"></span>
+      </button>
+      <ul class="navbar-menu" id="navbarMenu">
+        <li><a href="#hero" class="nav-link active">Beranda</a></li>
+        <li><a href="#sambutan" class="nav-link">Sambutan</a></li>
+        <li><a href="#acara" class="nav-link">Acara</a></li>
+        <li><a href="#countdown" class="nav-link">Hitung Mundur</a></li>
+        <li><a href="#galeri" class="nav-link">Galeri</a></li>
+        <li><a href="#lokasi" class="nav-link">Lokasi</a></li>
+        <li><a href="#rsvp" class="nav-link">RSVP</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-particles" id="heroParticles"></div>
+    <div class="container hero-container">
+      <div class="hero-content fade-up">
+        <div class="hero-bismillah">
+          <p>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        </div>
+        <p class="hero-greeting" id="heroGreeting">Kepada Yth.</p>
+        <h1 class="hero-title">Reuni Haji 2024</h1>
+        <p class="hero-subtitle">Menjalin Kembali Silaturahmi Jamaah Haji</p>
+        <div class="hero-divider">
+          <span class="divider-line"></span>
+          <i class="fas fa-star divider-icon"></i>
+          <span class="divider-line"></span>
+        </div>
+        <button class="btn btn-primary hero-btn" id="openUndangan">
+          <span>Buka Undangan</span>
+          <i class="fas fa-arrow-down"></i>
+        </button>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ==================== SAMBUTAN SECTION ==================== -->
+  <section class="section sambutan" id="sambutan">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">Sambutan</span>
+        <h2 class="section-title">Salam Pembuka</h2>
+        <div class="section-divider">
+          <span class="divider-line"></span>
+          <i class="fas fa-star divider-icon"></i>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+
+      <div class="sambutan-card fade-up">
+        <div class="sambutan-salam">
+          <p class="salam-arab">اَلسَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ</p>
+        </div>
+        <p class="sambutan-text">
+          Alhamdulillah, segala puji bagi Allah SWT yang telah mempertemukan kita kembali
+          dalam majelis silaturahmi yang penuh berkah ini. Dengan penuh rasa syukur,
+          kami mengundang Bapak/Ibu/Saudara/Saudari untuk hadir dalam acara Reuni Haji 2024,
+          sebagai ajang untuk kembali menjalin tali persaudaraan sesama jamaah haji.
+        </p>
+        <div class="sambutan-quote">
+          <i class="fas fa-quote-right quote-icon"></i>
+          <blockquote>
+            "Dan bertakwalah kepada Allah yang dengan (mempergunakan) nama-Nya kamu saling meminta satu sama lain, dan peliharalah hubungan silaturahmi. Sesungguhnya Allah selalu menjaga dan mengawasi kamu."
+            <cite>— QS. An-Nisa: 1</cite>
+          </blockquote>
+        </div>
+        <p class="sambutan-greeting">
+          Wassalamu'alaikum Warahmatullahi Wabarakatuh
+        </p>
+        <p class="sambutan-host">Ibu Hj. Ining</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ACARA SECTION ==================== -->
+  <section class="section acara" id="acara">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">Informasi</span>
+        <h2 class="section-title">Detail Acara</h2>
+        <div class="section-divider">
+          <span class="divider-line"></span>
+          <i class="fas fa-star divider-icon"></i>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+
+      <div class="acara-grid">
+        <div class="acara-card fade-up">
+          <div class="acara-icon">
+            <i class="fas fa-calendar-alt"></i>
+          </div>
+          <h3 class="acara-label">Hari & Tanggal</h3>
+          <p class="acara-value">Minggu, 5 Juli 2026</p>
+        </div>
+
+        <div class="acara-card fade-up">
+          <div class="acara-icon">
+            <i class="fas fa-clock"></i>
+          </div>
+          <h3 class="acara-label">Waktu</h3>
+          <p class="acara-value">08:00 - 12:00 WIB</p>
+        </div>
+
+        <div class="acara-card fade-up">
+          <div class="acara-icon">
+            <i class="fas fa-map-marker-alt"></i>
+          </div>
+          <h3 class="acara-label">Lokasi</h3>
+          <p class="acara-value">Kediaman Ibu Ining</p>
+          <p class="acara-address">Kp. Sukamaju RT 013 / RW 007</p>
+          <p class="acara-address">Desa Sukajadi, Kec. Pondoksalam</p>
+          <p class="acara-address">Kab. Purwakarta, Jawa Barat</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== COUNTDOWN SECTION ==================== -->
+  <section class="section countdown" id="countdown">
+    <div class="countdown-overlay"></div>
+    <div class="container">
+      <div class="section-header fade-up light">
+        <span class="section-tag">Hitung Mundur</span>
+        <h2 class="section-title">Menuju Acara</h2>
+        <div class="section-divider">
+          <span class="divider-line"></span>
+          <i class="fas fa-star divider-icon"></i>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+
+      <div class="countdown-grid fade-up" id="countdownGrid">
+        <div class="countdown-item">
+          <span class="countdown-number" id="days">00</span>
+          <span class="countdown-label">Hari</span>
+        </div>
+        <div class="countdown-separator">:</div>
+        <div class="countdown-item">
+          <span class="countdown-number" id="hours">00</span>
+          <span class="countdown-label">Jam</span>
+        </div>
+        <div class="countdown-separator">:</div>
+        <div class="countdown-item">
+          <span class="countdown-number" id="minutes">00</span>
+          <span class="countdown-label">Menit</span>
+        </div>
+        <div class="countdown-separator">:</div>
+        <div class="countdown-item">
+          <span class="countdown-number" id="seconds">00</span>
+          <span class="countdown-label">Detik</span>
+        </div>
+      </div>
+
+      <p class="countdown-text fade-up">Insya Allah, acara akan dilaksanakan pada:</p>
+      <p class="countdown-date fade-up">Minggu, 5 Juli 2026</p>
+    </div>
+  </section>
+
+  <!-- ==================== GALERI SECTION ==================== -->
+  <section class="section galeri" id="galeri">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">Kenangan</span>
+        <h2 class="section-title">Galeri Kenangan</h2>
+        <div class="section-divider">
+          <span class="divider-line"></span>
+          <i class="fas fa-star divider-icon"></i>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+
+      <div class="galeri-grid fade-up" id="galeriGrid">
+        <!-- Galeri items akan di-generate oleh JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== LIGHTBOX / 3D CAROUSEL ==================== -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Tutup">
+      <i class="fas fa-times"></i>
+    </button>
+
+    <div class="carousel-container" id="carouselContainer">
+      <div class="carousel-track" id="carouselTrack"></div>
+    </div>
+
+    <button class="lightbox-nav lightbox-nav-prev" id="lightboxPrev" aria-label="Sebelumnya">
+      <i class="fas fa-chevron-left"></i>
+    </button>
+    <button class="lightbox-nav lightbox-nav-next" id="lightboxNext" aria-label="Selanjutnya">
+      <i class="fas fa-chevron-right"></i>
+    </button>
+
+    <div class="lightbox-bottom-bar">
+      <span class="lightbox-counter" id="lightboxCounter"></span>
+      <button class="lightbox-download" id="lightboxDownload" aria-label="Download Foto">
+        <i class="fas fa-download"></i>
+        <span>Download</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== LOKASI SECTION ==================== -->
+  <section class="section lokasi" id="lokasi">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">Lokasi</span>
+        <h2 class="section-title">Tempat Acara</h2>
+        <div class="section-divider">
+          <span class="divider-line"></span>
+          <i class="fas fa-star divider-icon"></i>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+
+      <div class="lokasi-card fade-up">
+        <i class="fas fa-map-marker-alt lokasi-decor" aria-hidden="true"></i>
+        <div class="lokasi-info">
+          <p class="lokasi-eyebrow">
+            <i class="fas fa-map-pin"></i>
+            Lokasi Acara
+          </p>
+          <h3>Kediaman Ibu Hj. Ining</h3>
+          <div class="lokasi-address">
+            <p>Kp. Sukamaju RT 013 / RW 007</p>
+            <p class="lokasi-address-line">Desa Sukajadi, Kec. Pondoksalam</p>
+            <p class="lokasi-address-line">Kab. Purwakarta, Jawa Barat</p>
+          </div>
+        </div>
+        <img src="assets/images/location-preview.png" alt="Lokasi" class="lokasi-image" style="width:100%;height:auto;border-radius:28px;box-shadow:var(--shadow-md);margin-bottom:16px;" onclick="window.open('https://maps.app.goo.gl/MnUAqgiMMAcwhHao8','_blank');" />
+<a
+          href="https://maps.app.goo.gl/MnUAqgiMMAcwhHao8"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary lokasi-btn"
+        >
+          <i class="fas fa-map-marked-alt"></i>
+          Buka di Google Maps
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== RSVP / BUKU TAMU SECTION ==================== -->
+  <section class="section rsvp" id="rsvp">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">RSVP</span>
+        <h2 class="section-title">Buku Tamu</h2>
+        <div class="section-divider">
+          <span class="divider-line"></span>
+          <i class="fas fa-star divider-icon"></i>
+          <span class="divider-line"></span>
+        </div>
+        <p class="section-desc">Konfirmasi kehadiran dan sampaikan pesan untuk panitia</p>
+      </div>
+
+      <div class="rsvp-container fade-up">
+        <form class="rsvp-form" id="rsvpForm" novalidate>
+          <div class="form-group">
+            <label for="guestName">Nama Lengkap <span class="required">*</span></label>
+            <input
+              type="text"
+              id="guestName"
+              name="guestName"
+              class="form-control"
+              placeholder="Masukkan nama lengkap"
+              required
+              autocomplete="name"
+            >
+            <span class="form-error" id="nameError">Nama harus diisi</span>
+          </div>
+
+          <div class="form-group">
+            <label for="guestAttendance">Kehadiran <span class="required">*</span></label>
+            <select id="guestAttendance" name="guestAttendance" class="form-control" required>
+              <option value="">— Pilih Kehadiran —</option>
+              <option value="Hadir">Hadir, Insya Allah</option>
+              <option value="Tidak Hadir">Mohon Maaf, Tidak Bisa Hadir</option>
+              <option value="Ragu">Masih Ragu</option>
+            </select>
+            <span class="form-error" id="attendanceError">Pilih status kehadiran</span>
+          </div>
+
+          <div class="form-group">
+            <label for="guestMessage">Pesan & Doa</label>
+            <textarea
+              id="guestMessage"
+              name="guestMessage"
+              class="form-control"
+              placeholder="Tulis pesan dan doa untuk acara ini..."
+              rows="4"
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary rsvp-submit">
+            <i class="fas fa-paper-plane"></i>
+            Kirim
+          </button>
+        </form>
+
+        <div class="rsvp-messages" id="rsvpMessages">
+          <h3 class="messages-title">
+            <i class="fas fa-comments"></i>
+            Pesan Tamu
+          </h3>
+          <div class="messages-list" id="messagesList">
+            <!-- Messages will be rendered by JavaScript -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PENUTUP SECTION ==================== -->
+  <section class="section penutup" id="penutup">
+    <div class="penutup-overlay"></div>
+    <div class="container">
+      <div class="penutup-content fade-up">
+        <div class="penutup-bismillah">
+          <p>جَزَاكُمُ اللَّهُ خَيْرًا كَثِيرًا</p>
+          <p class="penutup-arti">Semoga Allah membalas kalian dengan kebaikan yang banyak</p>
+        </div>
+
+        <h2 class="penutup-title">Terima Kasih</h2>
+
+        <div class="penutup-divider">
+          <span class="divider-line"></span>
+          <i class="fas fa-star divider-icon"></i>
+          <span class="divider-line"></span>
+        </div>
+
+        <p class="penutup-text">
+          Demikian undangan ini kami sampaikan. Kehadiran dan doa restu dari
+          Bapak/Ibu/Saudara/Saudari sekalian sangat berarti bagi kami.
+        </p>
+
+        <div class="penutup-doa">
+          <h4>Doa Kami</h4>
+          <p class="doa-arab">
+            رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِنْ ذُرِّيَّتِنَا أُمَّةً مُسْلِمَةً لَكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَا ۚ إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ
+          </p>
+          <div class="doa-separator">
+            <span class="doa-dot"></span>
+            <span class="doa-dot"></span>
+            <span class="doa-dot"></span>
+          </div>
+          <p class="doa-terjemahan">
+            "Ya Tuhan kami, jadikanlah kami berdua orang yang berserah diri kepada-Mu, dan jadikanlah dari keturunan kami umat yang berserah diri kepada-Mu, serta tunjukkanlah kepada kami tata cara ibadah (manasik kami), dan terimalah tobat kami. Sesungguhnya Engkau Maha Penerima tobat lagi Maha Penyayang."
+          </p>
+          <cite class="doa-sumber">— QS. Al-Baqarah: 128</cite>
+        </div>
+
+        <p class="penutup-wassalam">
+          Wassalamu'alaikum Warahmatullahi Wabarakatuh
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== AKSI SECTION ==================== -->
+  <section class="section aksi" id="aksi">
+    <div class="container">
+      <div class="section-header fade-up">
+        <span class="section-tag">Aksi</span>
+        <h2 class="section-title">Simpan & Bagikan</h2>
+        <div class="section-divider">
+          <span class="divider-line"></span>
+          <i class="fas fa-star divider-icon"></i>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+
+      <div class="aksi-card fade-up">
+        <div class="aksi-buttons">
+          <button class="aksi-btn aksi-calendar" onclick="saveToCalendar()" aria-label="Simpan ke Kalender">
+            <span class="aksi-btn-icon">
+              <i class="fas fa-calendar-plus"></i>
+            </span>
+            <span class="aksi-btn-label">Simpan ke Kalender</span>
+            <span class="aksi-btn-sub">Tambahkan ke Google Calendar</span>
+          </button>
+          <button class="aksi-btn aksi-share" onclick="shareInvitation()" aria-label="Bagikan Undangan">
+            <span class="aksi-btn-icon">
+              <i class="fas fa-share-alt"></i>
+            </span>
+            <span class="aksi-btn-label">Bagikan Undangan</span>
+            <span class="aksi-btn-sub">Kirim ke teman & keluarga</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Share Fallback Popup -->
+    <div class="share-popup" id="sharePopup">
+      <div class="share-popup-content">
+        <button class="share-popup-close" onclick="closeSharePopup()" aria-label="Tutup">
+          <i class="fas fa-times"></i>
+        </button>
+        <h4 class="share-popup-title">Bagikan Undangan</h4>
+        <p class="share-popup-desc">Pilih cara untuk membagikan undangan:</p>
+        <div class="share-popup-actions">
+          <button class="share-popup-btn share-popup-copy" onclick="copyLink()">
+            <i class="fas fa-link"></i>
+            Salin Link
+          </button>
+          <button class="share-popup-btn share-popup-wa" onclick="shareWhatsApp()">
+            <i class="fab fa-whatsapp"></i>
+            Bagikan WhatsApp
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="share-popup-backdrop" id="sharePopupBackdrop" onclick="closeSharePopup()"></div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <i class="fas fa-kaaba"></i>
+          <h3>Reuni Haji 2024</h3>
+        </div>
+        <p class="footer-text">
+          "Sebaik-baik manusia adalah yang paling bermanfaat bagi manusia lainnya."
+        </p>
+        <p class="footer-copyright">
+          &copy; 2026 Reuni Haji 2024
+        </p>
+        <p class="footer-credit">
+          Dirancang &amp; Dikembangkan oleh
+          <a
+            href="https://wa.me/6281215035275?text=Assalamu%27alaikum,%20saya%20melihat%20website%20undangan%20Reuni%20Haji%20dan%20tertarik%20untuk%20membuat%20website%20serupa.%20Boleh%20bertanya%20lebih%20lanjut"
+            target="_blank"
+            rel="noopener noreferrer"
+          >ZyyDev</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== SCROLL TO TOP ==================== -->
+  <button class="scroll-top" id="scrollTop" aria-label="Kembali ke atas">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

@@ -17,14 +17,14 @@ const CONFIG = {
   gallery: [],
 
   // Nama default jika tidak ada parameter URL
-  defaultGuest: 'Bapak/Ibu/Saudara/Saudari',
+  defaultGuest: 'Bapak H., Ibu Hj. beserta rombongan KBIH',
 
   // Endpoint Google Apps Script untuk integrasi Buku Tamu ke Google Sheets
   guestBookEndpoint: 'https://script.google.com/macros/s/AKfycbzSqKwN7uKGzxhC3EtFqQWka9B8kfFv8PPFx6JwxSvLRaVTs7LVFkaHGgS8xDmkjVB9qw/exec',
 };
 
-// Generate 21 foto
-for (let i = 1; i <= 21; i++) {
+// Generate 22 foto
+for (let i = 1; i <= 22; i++) {
   CONFIG.gallery.push({
     id: i,
     src: `assets/images/foto${i}.jpeg`,
@@ -58,19 +58,26 @@ function initLoadingScreen() {
   const loadingScreen = document.getElementById('loading-screen');
   const openBtn = document.getElementById('openUndangan');
 
-  // Sembunyikan loading setelah 2 detik, atau saat tombol diklik
-  const hideLoading = () => {
+  // Cegah browser mengingat posisi scroll setelah refresh
+  if ('scrollRestoration' in history) {
+    history.scrollRestoration = 'manual';
+  }
+  // Paksa halaman ke atas sebelum kunci scroll
+  window.scrollTo(0, 0);
+
+  // Kunci scroll sampai undangan dibuka
+  document.body.style.overflow = 'hidden';
+
+  // Sembunyikan loading setelah 2.5 detik (scroll tetap terkunci)
+  setTimeout(() => {
     loadingScreen.classList.add('hidden');
-    document.body.style.overflow = '';
-  };
+  }, 2500);
 
-  // Auto-hide setelah 2.5 detik
-  setTimeout(hideLoading, 2500);
-
-  // Tombol "Buka Undangan" juga tutup loading
+  // Tombol "Buka Undangan" buka kunci scroll dan scroll ke sambutan
   openBtn.addEventListener('click', (e) => {
     e.preventDefault();
-    hideLoading();
+    loadingScreen.classList.add('hidden');
+    document.body.style.overflow = '';
     // Scroll ke section sambutan
     document.getElementById('sambutan').scrollIntoView({ behavior: 'smooth' });
   });
@@ -85,7 +92,12 @@ function initGuestName() {
   const greetingEl = document.getElementById('heroGreeting');
 
   if (greetingEl) {
-    greetingEl.textContent = `Kepada Yth. ${guestName}`;
+    const idx = guestName.indexOf('beserta');
+    if (idx !== -1) {
+      greetingEl.innerHTML = `Kepada Yth. ${guestName.slice(0, idx).trim()}<br>${guestName.slice(idx)}`;
+    } else {
+      greetingEl.textContent = `Kepada Yth. ${guestName}`;
+    }
   }
 }
 

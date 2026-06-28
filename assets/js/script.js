@@ -17,7 +17,7 @@ const CONFIG = {
   gallery: [],
 
   // Nama default jika tidak ada parameter URL
-  defaultGuest: 'Bapak H., Ibu Hj. beserta rombongan KBIH',
+  defaultGuest: 'Bapak H., Ibu Hj. beserta KBIH Al-Hikmah',
 
   // Endpoint Google Apps Script untuk integrasi Buku Tamu ke Google Sheets
   guestBookEndpoint: 'https://script.google.com/macros/s/AKfycbzSqKwN7uKGzxhC3EtFqQWka9B8kfFv8PPFx6JwxSvLRaVTs7LVFkaHGgS8xDmkjVB9qw/exec',
